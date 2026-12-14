@@ -38,7 +38,7 @@ MonoBehaviour:
     ParentPath: Master-Mixer Hierarchy\Default Work Unit
     guid: 91f10b6dcc987546ab33fafb58766f78
     GuidInternal: 
-    m_lastTime: -8584636568121292960
+    m_lastTime: -8584636472633803586
     List:
     - name: Master Audio Bus
       guid: d8a41415a61d2a41a17e75ca0c2149f3
@@ -179,7 +179,7 @@ MonoBehaviour:
     ParentPath: Events\Daniel
     guid: 16bd7a06619d98478594f16b572c065c
     GuidInternal: 
-    m_lastTime: -8584636508966038411
+    m_lastTime: -8584636472656253343
     List:
     - name: Exit_Water
       guid: c7148995323f1e4b85cbaaa0fb0335c7
@@ -196,8 +196,8 @@ MonoBehaviour:
         guid: c7148995323f1e4b85cbaaa0fb0335c7
       Path: Events\Daniel\Exit_Water
       maxAttenuation: 0
-      maxDuration: 0
-      minDuration: 0
+      maxDuration: -1
+      minDuration: -1
     - name: Play_Compass_Diegetic
       guid: 9ccd9399554be943a80bef68fa35e917
       id: 2778686059
@@ -212,7 +212,7 @@ MonoBehaviour:
         ObjectType: 3
         guid: 9ccd9399554be943a80bef68fa35e917
       Path: Events\Daniel\Play_Compass_Diegetic
-      maxAttenuation: 50
+      maxAttenuation: 0
       maxDuration: -1
       minDuration: -1
     - name: Play_Compass_Pickup
@@ -230,8 +230,8 @@ MonoBehaviour:
         guid: e82ec11cefb6b94eb4d27d069070eb93
       Path: Events\Daniel\Play_Compass_Pickup
       maxAttenuation: 0
-      maxDuration: 1.5473015
-      minDuration: 1.5473015
+      maxDuration: -1
+      minDuration: -1
     - name: Play_Compass_Spin
       guid: 23d01352e28ab746918c936a225ea2f7
       id: 1046130049
@@ -263,7 +263,7 @@ MonoBehaviour:
         ObjectType: 3
         guid: 4369367c7a6d504da679554ceee71cee
       Path: Events\Daniel\Play_Creature
-      maxAttenuation: 40
+      maxAttenuation: 0
       maxDuration: -1
       minDuration: -1
     - name: Play_Door_Loop
@@ -280,7 +280,7 @@ MonoBehaviour:
         ObjectType: 3
         guid: 4c044fa980fda24b85a0a97e4a1a88c0
       Path: Events\Daniel\Play_Door_Loop
-      maxAttenuation: 40
+      maxAttenuation: 0
       maxDuration: -1
       minDuration: -1
     - name: Play_Fluorescent_Light
@@ -297,7 +297,7 @@ MonoBehaviour:
         ObjectType: 3
         guid: 8bdc0e41a0f10f4483b9964a1a1d6ada
       Path: Events\Daniel\Play_Fluorescent_Light
-      maxAttenuation: 15
+      maxAttenuation: 0
       maxDuration: -1
       minDuration: -1
     - name: Play_Journal
@@ -315,8 +315,8 @@ MonoBehaviour:
         guid: b892b635b563f9448839d5ae266145a3
       Path: Events\Daniel\Play_Journal
       maxAttenuation: 0
-      maxDuration: 1.0782083
-      minDuration: 0.71090627
+      maxDuration: -1
+      minDuration: -1
     - name: Play_Jumpscare
       guid: f6c3f7f02384dc4eb90953a11dfd19b6
       id: 3840943850
@@ -332,8 +332,8 @@ MonoBehaviour:
         guid: f6c3f7f02384dc4eb90953a11dfd19b6
       Path: Events\Daniel\Play_Jumpscare
       maxAttenuation: 0
-      maxDuration: 4.363646
-      minDuration: 4.363625
+      maxDuration: -1
+      minDuration: -1
     - name: Play_Lights_Off
       guid: 5f4c7c7d0c85b24f8f7f857737f01ae6
       id: 3715338011
@@ -349,8 +349,8 @@ MonoBehaviour:
         guid: 5f4c7c7d0c85b24f8f7f857737f01ae6
       Path: Events\Daniel\Play_Lights_Off
       maxAttenuation: 0
-      maxDuration: 6
-      minDuration: 6
+      maxDuration: -1
+      minDuration: -1
     - name: Play_Submerge
       guid: 3f5478e4d827d744b2eade8f17f07298
       id: 3598212264
@@ -366,8 +366,8 @@ MonoBehaviour:
         guid: 3f5478e4d827d744b2eade8f17f07298
       Path: Events\Daniel\Play_Submerge
       maxAttenuation: 0
-      maxDuration: 5.1690936
-      minDuration: 5.1690936
+      maxDuration: -1
+      minDuration: -1
     - name: Play_Swim
       guid: ac81858c0c019b41b34f20ec57430dd8
       id: 165772206
@@ -400,8 +400,8 @@ MonoBehaviour:
         guid: c9a7be2950adbd4086695d71e3c59884
       Path: Events\Daniel\Play_Transition
       maxAttenuation: 0
-      maxDuration: 2.2233787
-      minDuration: 2.2233787
+      maxDuration: -1
+      minDuration: -1
     - name: Play_Walk
       guid: a27b58a0419cd7449bf6d2bfec9880d7
       id: 1589278981
@@ -434,8 +434,8 @@ MonoBehaviour:
         guid: 426d1028ee5c434ca006dc098d296bf0
       Path: Events\Daniel\Stop_Compass_Diegetic
       maxAttenuation: 0
-      maxDuration: 0
-      minDuration: 0
+      maxDuration: -1
+      minDuration: -1
     - name: Stop_Compass_Spin
       guid: 2bd0f16687575f458fede93fda657d5d
       id: 614252659
@@ -451,8 +451,8 @@ MonoBehaviour:
         guid: 2bd0f16687575f458fede93fda657d5d
       Path: Events\Daniel\Stop_Compass_Spin
       maxAttenuation: 0
-      maxDuration: 0
-      minDuration: 0
+      maxDuration: -1
+      minDuration: -1
     - name: Stop_Noises
       guid: a9bbe6a894a28846843b06be1d642894
       id: 2537705801
@@ -468,8 +468,8 @@ MonoBehaviour:
         guid: a9bbe6a894a28846843b06be1d642894
       Path: Events\Daniel\Stop_Noises
       maxAttenuation: 0
-      maxDuration: 0
-      minDuration: 0
+      maxDuration: -1
+      minDuration: -1
     - name: Stop_Swim
       guid: d954633eed53df4aaddd47fcef1f550d
       id: 127261724
@@ -485,8 +485,8 @@ MonoBehaviour:
         guid: d954633eed53df4aaddd47fcef1f550d
       Path: Events\Daniel\Stop_Swim
       maxAttenuation: 0
-      maxDuration: 0
-      minDuration: 0
+      maxDuration: -1
+      minDuration: -1
     - name: Stop_Walk
       guid: 8523a13ba6ace54385a04db01573ddaa
       id: 3140964691
@@ -502,8 +502,8 @@ MonoBehaviour:
         guid: 8523a13ba6ace54385a04db01573ddaa
       Path: Events\Daniel\Stop_Walk
       maxAttenuation: 0
-      maxDuration: 0
-      minDuration: 0
+      maxDuration: -1
+      minDuration: -1
   - PhysicalPath: Events\Default Work Unit.wwu
     PathAndIcons:
     - ElementName: Events

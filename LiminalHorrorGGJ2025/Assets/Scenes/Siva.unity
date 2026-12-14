@@ -258,6 +258,7 @@ MonoBehaviour:
   transitionController: {fileID: 429324306}
   teleportObject: {fileID: 967075651}
   renderTexCamera: {fileID: 1891370461}
+  badCanvas: {fileID: 0}
 --- !u!114 &76173292
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11425,6 +11426,9 @@ MonoBehaviour:
   fogObject: {fileID: 1604135118}
   compassImage: {fileID: 0}
   paperProx: {fileID: 0}
+  creditsObject: {fileID: 0}
+  renderTexObj: {fileID: 0}
+  lightAndWaterController: {fileID: 0}
   currLevel: 0
 --- !u!1 &1891370461
 GameObject:
